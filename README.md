@@ -1,4 +1,6 @@
-# Leo (@suiddlc)
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:38bdf8&height=180&section=header&text=Leo&fontSize=56&fontColor=f8fafc&fontAlignY=38" width="100%" alt="Leo banner" />
+</p>
 
 ### about
 
@@ -15,4 +17,9 @@ Generalist dev in progress exploring systems, backend APIs, Linux environments, 
 
 ### currently building
 
-Studying multi-agent video workflows (script, voice, render, and audit pipeline) and lightweight terminal utilities.
+- **[multi-agent-video-studio](https://github.com/suiddlc/multi-agent-video-studio)**: a multi-agent video production pipeline (Claude Code sub-agents, Python workers, Remotion 2.5D rendering, and an automated quality gate).
+- Lightweight terminal utilities.
+
+### activity
+
+![GitHub activity graph](https://github-readme-activity-graph.vercel.app/graph?username=suiddlc&bg_color=0d1117&color=38bdf8&line=38bdf8&point=f8fafc&area=true&hide_border=true)
