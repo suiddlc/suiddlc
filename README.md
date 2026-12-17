@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:38bdf8&height=180&section=header&text=Leo&fontSize=56&fontColor=f8fafc&fontAlignY=38" width="100%" alt="Leo banner" />
-</p>
+<div align="center"><img src="./banner.jpg" width="100%" /></div>
 
 ### about
 
