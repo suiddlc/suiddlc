@@ -1,4 +1,4 @@
-<div align="center"><img src="./banner.jpg" width="100%" /></div>
+<div align="center"><img src="./banner.jpg" width="520" /></div>
 
 ### about
 
