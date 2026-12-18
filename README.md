@@ -15,7 +15,7 @@ Generalist dev in progress exploring systems, backend APIs, Linux environments, 
 
 ### currently building
 
-- **[multi-agent-video-studio](https://github.com/suiddlc/multi-agent-video-studio)**: a multi-agent video production pipeline (Claude Code sub-agents, Python workers, Remotion 2.5D rendering, and an automated quality gate).
+- **[multi-agents-video-studio](https://github.com/suiddlc/multi-agent-video-studio)**: a multi-agent video production pipeline (Claude Code sub-agents, Python workers, Remotion 2.5D rendering, and an automated quality gate).
 - Lightweight terminal utilities.
 
 ### activity
