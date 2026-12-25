@@ -1,0 +1,41 @@
+name: stats
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  push:
+    branches: [main]
+    paths: [scripts/**, .github/workflows/stats.yml]
+  workflow_dispatch:
+concurrency:
+  group: stats
+permissions:
+  contents: write
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/stats.py
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          LOGIN: ${{ github.repository_owner }}
+      # snake eating the contribution graph
+      - uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            assets/snake-dark.svg?color_snake=#ff5a3c&color_dots=#161b22,#4a1714,#8a2a1e,#cf4328,#ff8a2a
+            assets/snake-light.svg?color_snake=#d1242f&color_dots=#ebedf0,#ffd3c2,#ff9f7d,#f2613f,#b62d18
+      # pixel bonsai grown from the history (MIT, egorthinks/git-bonsai)
+      - uses: egorthinks/git-bonsai@665258cab3f304cfb33a96fc7bf108cec1f452f3
+        with:
+          output-dir: assets
+          commit: "false"
+      - run: |
+          git add assets
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "update stats"
+          git pull --rebase -q
+          git push

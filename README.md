@@ -1,23 +1,42 @@
-<div align="center"><img src="./banner.jpg" width="100%" /></div>
+<div align="center"><img src="./banner.jpg" width="100%" alt="" /></div>
 
-### about
+<p align="center">
+  <img src="assets/header.svg" width="100%" alt="hey, I'm Leo. I build small tools in Rust and Python.">
+</p>
 
-Generalist dev in progress exploring systems, backend APIs, Linux environments, and AI agent workflows. Learning by building lightweight tools across Python, Rust, and C++.
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=suiddlc&label=Profile%20views&color=ff5a3c&style=for-the-badge" alt="Profile views">
+</p>
 
-### core skills
+<a href="https://github.com/egorthinks/git-bonsai"><img align="right" src="assets/bonsai-growth.gif" width="340" alt="A pixel-art bonsai grown from my GitHub history"></a>
 
-<img src="https://skillicons.dev/icons?i=python,rust,cpp,typescript,sqlite,fastapi,docker,git,linux,debian,bash&theme=dark" />
+### 👨‍💻 About me
 
-- **languages:** Python • Rust • C++ • TypeScript • SQL
-- **backend & databases:** FastAPI • SQLite • REST APIs
-- **ai & media tooling:** Remotion • FFmpeg • ElevenLabs API
-- **os & tools:** Linux (Debian / Void) • Git • Docker • Obsidian
+- 🌱 Generalist dev in progress, learning by building
+- 📊 **[syspulse](https://github.com/suiddlc/syspulse)**<br>Process monitor for the Windows terminal, written in Rust
+- 🔍 **[dupfind](https://github.com/suiddlc/dupfind)**<br>Finds duplicate files by content, deletes them only if you ask
+- 🎞️ **[render-queue](https://github.com/suiddlc/render-queue)**<br>REST API to queue and track video jobs
+- 🎬 **[multi-agent-video-studio](https://github.com/suiddlc/multi-agent-video-studio)**<br>Python workers and Remotion 2.5D rendering
+- 💬 Ask me about **Rust, Python and Linux**
 
-### currently building
+<br clear="both">
 
-- **[multi-agents-video-studio](https://github.com/suiddlc/multi-agent-video-studio)**: a multi-agent video production pipeline (sub-agents, Python workers, Remotion 2.5D rendering, and an automated quality gate).
-- Lightweight terminal utilities.
+### 🛠️ Stuff I use
 
-### activity
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=rust,python,cpp,ts,sqlite,fastapi,docker,git,github,linux,debian,bash&perline=9" alt="Rust, Python, C++, TypeScript, SQLite, FastAPI, Docker, Git, GitHub, Linux, Debian and Bash">
+</p>
 
-![GitHub activity graph](https://github-readme-activity-graph.vercel.app/graph?username=suiddlc&bg_color=0d1117&color=38bdf8&line=38bdf8&point=f8fafc&area=true&hide_border=true)
+### 📊 My GitHub
+
+<p align="center">
+  <img src="assets/overview.svg" width="49%" alt="My GitHub stats">
+  <img src="assets/langs.svg" width="49%" alt="My public repos by main language">
+</p>
+
+### 🐍 My commits, as snake food
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.svg">
+  <img src="assets/snake-light.svg" width="100%" alt="A snake eating my GitHub contribution graph">
+</picture>
