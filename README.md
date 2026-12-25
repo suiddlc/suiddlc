@@ -17,6 +17,7 @@
 - 🔍 **[dupfind](https://github.com/suiddlc/dupfind)**<br>Finds duplicate files by content, deletes them only if you ask
 - 🎞️ **[render-queue](https://github.com/suiddlc/render-queue)**<br>REST API to queue and track video jobs
 - 🎬 **[multi-agent-video-studio](https://github.com/suiddlc/multi-agent-video-studio)**<br>Python workers and Remotion 2.5D rendering
+- 🔮 **[raytracer](https://github.com/suiddlc/raytracer)**<br>Path tracer in C++17 with no dependencies
 - 💬 Ask me about **Rust, Python and Linux**
 
 <br clear="both">
